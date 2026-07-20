@@ -1,6 +1,6 @@
 # Virtual Pet Game
 
-A beginner Python terminal game where players adopt and care for a virtual pet.
+A terminal based python game where players adpot and care for a virtual pet.
 
 ## Features
 - Name your pet
